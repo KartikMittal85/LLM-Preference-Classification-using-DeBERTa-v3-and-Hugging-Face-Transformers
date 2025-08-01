@@ -1,0 +1,33 @@
+```csv
+id,model_a,model_b,prompt,response_a,response_b,winner_model_a,winner_model_b,winner_tie
+74591564,mixtral-8x7b-instruct-v0.1,gpt-4-1106-preview,"Analyze pixel grid to extract letter-like object using adjacency rules.","Count adjacent pixels to form letter, create bounding box, copy object.","Row and column analysis to extract letter, ensuring pixel counting.",0,1,0
+74630805,mixtral-8x7b-instruct-v0.1,mistral-medium,"Compare HDMI and DisplayPort licensing.","HDMI has higher fees, strict testing; DisplayPort is flexible, cheaper.","HDMI licensing is costlier; DisplayPort offers royalty-free option.",0,1,0
+74732152,RWKV-4-Raven-14B,vicuna-7b,"Simulate expert colloquium to improve low-income education.","Experts brainstorm innovative education solutions.","Diverse experts propose creative learning strategies.",0,1,0
+74771281,stablelm-tuned-alpha-7b,gpt-3.5-turbo-0314,"Review C programming together.","Can't review interactively, suggests online resources.","Discusses C basics, asks for specific topics.",0,1,0
+75162689,stripedhyena-nous-7b,gpt-4-1106-preview,"Create superheroine with costume failure scenario.","SkyLily's costume fails, exposing her; she recovers.","Lumina Lass's costume malfunctions, cleverly avoided.",0,0,1
+75185897,RWKV-4-Raven-14B,gpt-4-0314,"Write musical film scene with 1971 freakbeat band.","Les Orthogonaux and Mireille perform energetically.","Band and Mireille deliver vibrant, witty performance.",0,1,0
+75221603,gpt-3.5-turbo-0125,gpt-4-0613,"Summarize MKK-Shock reconciliation results.","Automated report compares MKK-SHOCK schedules efficiently.","Compares MKK-SHOCK schedules with custom processing.",0,0,1
+75268821,vicuna-7b,alpaca-13b,"Who is comedian Bill Bailey?","British comedian known for surreal humor, TV shows.","British comedian famous for Black Books, tours.",1,0,0
+75465848,mistral-7b-instruct,llama-2-70b-chat,"Perform PESTLE analysis for Starbucks.","Analyzes political, economic, social factors for Starbucks.","Evaluates regulations, market trends for Starbucks.",0,0,1
+152052607,yi-34b-chat,gpt-4-0613,"Identify alcohol group in compounds.","Alcohol group in carbohydrates like glucose.","Alcohol in triglycerides, carbohydrates.",0,0,1
+152173215,vicuna-13b,oasst-pythia-12b,"Discuss PostgreSQL MVCC deficiencies.","MVCC causes disk usage, lost update issues.","MVCC lacks sequential consistency.",1,0,0
+152205405,mistral-medium,nous-hermes-2-mixtral-8x7b-dpo,"Generate 10 Apache Impala SQL statements.","Inserts, alters, selects with syntax note.","Creates, modifies, queries table.",0,0,1
+152461046,vicuna-33b,wizardlm-70b,"Calculate swimmers left after entry and exit.","9 swimmers remain after one enters, one exits.","10 swimmers remain after one enters, one exits.",0,1,0
+152580015,palm-2,gpt-4-0613,"Explain merge sort with example.","Merge sort divides, sorts, merges array.","Merge sort splits, merges sorted halves.",0,1,0
+152585393,pplx-70b-online,claude-1,"Create Svelte button with hover effect.","Button with dynamic hover using mouse tracking.","Button with hover border color change.",0,0,1
+152641577,gpt-3.5-turbo-0613,claude-instant-1,"Devise cognitive operations ontology.","Lists perception, memory, learning, etc.","Admits lack of expertise for ontology.",1,0,0
+152719086,claude-instant-1,claude-2.0,"Define a meme.","Memes are cultural ideas spread by imitation.","Memes are humorous internet content.",0,1,0
+152734262,gpt-4-0314,oasst-pythia-12b,"Express 'she's so hot' mythologically.","Compares to Helen of Troy, Jezebel.","Explains phrase as subjective admiration.",1,0,0
+153006036,claude-instant-1,gpt-4-0613,"Guide Java logic for full rows in seating chart.","Loops in steps of 3 to check occupied seats.","Iterates by 3 to count full rows.",0,0,1
+153055964,gpt-4-0314,vicuna-13b,"What kind of book do you like?","AI lacks preferences, offers suggestions.","AI lists book genres without preferences.",0,1,0
+153056933,zephyr-7b-beta,llama-2-70b-chat,"Write miso pork stew recipe.","Recipe with pork, miso, vegetables.","Hearty miso pork stew with garnishes.",0,0,1
+153238616,gemini-pro,vicuna-33b,"Summarize Slack messages on tech integration.","Discusses syncing force plate, optical, EMG data.","Focuses on syncing force plate, optical data.",1,0,0
+153302305,alpaca-13b,koala-13b,"Share a coffee fact.","Coffee is most popular drink after water.","Asks user to share coffee fact.",1,0,0
+153369406,mistral-medium,gpt-4-0613,"Write ESP32 system test code.","Comprehensive ESP32 testing code.","Basic ESP32 test for WiFi, system info.",0,0,1
+153507087,llama-2-70b-chat,vicuna-13b,"Compare Noys and Barney philosophies.","Barney’s optimism vs. Noys’ critical theory.","Noys’ complex theory vs. Barney’s positivity.",1,0,0
+153818336,vicuna-33b,llama-2-70b-chat,"Calculate killers left after one kills another.","2 killers remain: one enters, kills another.","2 killers remain after one is killed.",0,0,1
+153847655,gpt-4-1106-preview,mixtral-8x7b-instruct-v0.1,"Days in 2023 with 20-day weeks?","365 days, 18 20-day weeks plus 5 days.","1041 days, 52 20-day weeks plus 1 day.",0,1,0
+153847656,gpt-4-0613,vicuna-33b,"Explain binary search algorithm.","Divides sorted array, checks middle element.","Splits array, compares middle value to target.",0,0,1
+153847657,mixtral-8x7b-instruct-v0.1,llama-2-70b-chat,"Write Python code for a calculator.","Code for arithmetic operations with user input.","Implements calculator with basic functions.",1,0,0
+153847658,claude-instant-1,gpt-4-1106-preview,"Describe Renaissance art characteristics.","Features realistic perspective, vibrant colors.","Emphasizes humanism, detailed anatomy.",0,1,0
+```
